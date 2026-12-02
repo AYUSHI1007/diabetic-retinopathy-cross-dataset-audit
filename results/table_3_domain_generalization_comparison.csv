@@ -1,0 +1,5 @@
+Metric,Source (APTOS 2019),External (IDRiD),Generalization Gap (Δ)
+Accuracy,83.64%,32.69%,+50.95%
+Quadratic Weighted Kappa (QWK),0.9072,0.0158,+0.8914
+Macro-F1 Score,0.7277,0.1656,+0.5621
+Mean Absolute Grade Error (MAGE),0.211,1.245,+1.034 grades

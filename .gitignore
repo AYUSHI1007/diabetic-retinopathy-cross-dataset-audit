@@ -1,0 +1,24 @@
+# Datasets (too large for GitHub)
+data/
+*.zip
+*.tar.gz
+
+# Model weights / checkpoints
+*.pth
+*.pt
+*.onnx
+checkpoints/
+
+# Python cache & environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.env
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
